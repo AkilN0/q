@@ -2,3 +2,4 @@
 # Change only the link. Never change a short code after printing.
 test https://www.signatures1.com/
 redirect https://maps.app.goo.gl/i6VvzuLSncZfUjKD6
+redirect_change https://maps.app.goo.gl/kgreYbTPbqPVfzmL6
