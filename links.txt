@@ -1,0 +1,3 @@
+# One QR per line: shortcode, space, destination link
+# Change only the link. Never change a short code after printing.
+test https://www.google.com
